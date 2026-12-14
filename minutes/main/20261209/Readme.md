@@ -7,7 +7,7 @@ Present:
 1. Kunihiko Toumura
 1. Mahda Noura
 1. Robert Warren
-1. Tomoaki MIzushima
+1. Tomoaki Mizushima
 1. Daniel Peintner
 
 Regrets:
